@@ -42,7 +42,7 @@ python -m jupyterlab ranking.ipynb
 | `train.csv.gz` или `train.csv` | Показы с меткой `target` |
 | `test.csv.gz` или `test.csv` | Кандидаты для ранжирования |
 
-Запустите все ячейки ноутбука сверху вниз. 
+Запустите все ячейки ноутбука ranking.ipynb сверху вниз. 
 
 В результате появится `submission.csv` с колонками `search_id`, `item_id`, `score`. Для исходного теста это 979 632 пары из 29 368 выдач.
 
